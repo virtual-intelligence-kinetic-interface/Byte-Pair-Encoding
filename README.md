@@ -26,7 +26,7 @@ This is a **complete C# implementation of Byte Pair Encoding (BPE)** tokenizatio
 ### Clone & Run
 
 ```bash
-git clone https://github.com/yourusername/byte-pair-encoding.git
+git clone https://github.com/virtual-intelligence-kinetic-interface/byte-pair-encoding.git
 cd byte-pair-encoding
 dotnet run --project src/Bpe
 ```
