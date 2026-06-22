@@ -1,0 +1,10 @@
+.git/
+bin/
+obj/
+**/bin/
+**/obj/
+data/
+docs/
+tests/
+out_*.json
+*.md

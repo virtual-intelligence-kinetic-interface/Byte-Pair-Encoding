@@ -1,0 +1,3 @@
+# Never convert line endings. Reference data and test data must stay byte-exact,
+# and the tokenizer's correctness is verified byte-for-byte.
+* -text

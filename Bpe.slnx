@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Bpe/Bpe.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Bpe.Tests/Bpe.Tests.csproj" />
+  </Folder>
+</Solution>
