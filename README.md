@@ -309,8 +309,7 @@ If this project helped you understand BPE or saved you time, give it a ⭐!
 
 ## 📬 Questions?
 
-Open an [issue](https://github.com/yourusername/byte-pair-encoding/issues) or start a [discussion](https://github.com/yourusername/byte-pair-encoding/discussions).
-
+Open an [issue](https://github.com/virtual-intelligence-kinetic-interface/Byte-Pair-Encoding/issues) 
 ---
 
 > *"Good tokenization is the foundation of great language understanding."*
